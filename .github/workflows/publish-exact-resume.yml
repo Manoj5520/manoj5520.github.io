@@ -1,0 +1,50 @@
+name: Publish exact uploaded résumé
+on:
+  push:
+    branches: [main]
+    paths:
+      - "resume-transfer/READY"
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify and publish original PDF bytes
+        shell: bash
+        run: |
+          python - <<'PY'
+          import base64, hashlib, pathlib, sys
+          root = pathlib.Path("resume-transfer")
+          chunks = sorted(root.glob("part-*.txt"))
+          if not chunks:
+              raise SystemExit("No résumé transfer chunks found")
+          encoded = "".join(p.read_text(encoding="ascii").strip() for p in chunks)
+          data = base64.b64decode(encoded, validate=True)
+          digest = hashlib.sha256(data).hexdigest()
+          expected = "696b64aee282b8e7f60fe71131dd67e6f0b8c6ff4aec94269b78825a58ed5f01"
+          if digest != expected:
+              raise SystemExit(f"SHA-256 mismatch: {digest}")
+          if not data.startswith(b"%PDF-"):
+              raise SystemExit("Uploaded content is not a PDF")
+          targets = [
+              pathlib.Path("assets/docs/Vannam-Sai-Manoj-Resume.pdf"),
+              pathlib.Path("dossier/Vannam_Sai_Manoj_Resume.pdf"),
+          ]
+          for target in targets:
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(data)
+          print(f"Verified exact original: {len(data)} bytes; SHA-256 {digest}")
+          root.joinpath("READY").unlink(missing_ok=True)
+          import shutil
+          shutil.rmtree(root)
+          PY
+      - name: Commit exact résumé to portfolio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/docs/Vannam-Sai-Manoj-Resume.pdf dossier/Vannam_Sai_Manoj_Resume.pdf resume-transfer
+          git commit -m "Publish exact uploaded Operations and Market Intelligence resume"
+          git push
