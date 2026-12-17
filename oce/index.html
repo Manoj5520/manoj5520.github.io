@@ -21,6 +21,11 @@
 .footer{padding:28px 0 45px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:10px}.footer a{color:var(--burgundy)}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.process{grid-template-columns:repeat(2,1fr)}.step:nth-child(2n){border-right:0}.step:last-child{grid-column:1/-1}.examples{grid-template-columns:1fr}.reset-grid{grid-template-columns:1fr 1fr}.quote{grid-template-columns:5px 1fr}.quote small{grid-column:2}.links a:not(.back){display:none}}
 @media(max-width:520px){.section-head{grid-template-columns:45px 1fr;gap:12px}.num{font-size:27px}.process{grid-template-columns:1fr}.step,.step:nth-child(2n){border-right:0;border-bottom:1px solid var(--line);min-height:0}.step:last-child{grid-column:auto;border-bottom:0}.reset-grid{grid-template-columns:1fr}.boundary{grid-template-columns:1fr;gap:5px}.hero-art{min-height:260px}.quote p{font-size:23px}}
+.core-visual-section{padding:18px 0 46px;background:linear-gradient(180deg,rgba(255,255,255,.28),transparent)}
+.core-visual-figure{margin:0;border:1px solid #d6cec1;background:#f8f5ee;box-shadow:0 18px 48px rgba(24,34,53,.09)}
+.core-visual-figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.core-visual-figure figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px 18px;color:#737b84;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border-top:1px solid #ddd5c9}
+@media(max-width:650px){.core-visual-section{padding:10px 0 30px}.core-visual-figure figcaption{font-size:8px;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* OCE visual treatment — explanatory graphics, not decorative filler */
@@ -66,6 +71,14 @@
 <p class="oce-cover-note">A proposed behavioural concept · Developed by V. Sai Manoj</p>
 </div></section>
 <div class="wrap quote"><p>“An opportunity does not necessarily change. The emotional state through which it is evaluated may.”</p><small>OCE · Core proposition</small></div>
+<section class="core-visual-section" aria-label="OCE core proposition visual">
+  <div class="wrap">
+    <figure class="core-visual-figure">
+      <img src="/assets/img/oce-core-proposition.svg" alt="OCE editorial visual: a sculpted human profile and its shadow accompany the proposition that emotional state may influence how a new opportunity is evaluated." width="1536" height="1024" loading="lazy">
+      <figcaption><span>THE CORE PROPOSITION</span><span>OCE · V. SAI MANOJ</span></figcaption>
+    </figure>
+  </div>
+</section>
 <section class="section" id="at-a-glance"><div class="wrap">
 <header class="section-head"><span class="num">01</span><div><p class="kicker">OCE in plain language</p><h2>The new opportunity is not the old experience.</h2><p class="section-lede">OCE describes a possible carry-over effect: a previous experience in one setting leaves an emotional trace that may influence how a separate opportunity is judged. The person may be responding partly to the past, not only to the facts in front of them.</p></div></header>
 <div class="comparison">
