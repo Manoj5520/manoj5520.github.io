@@ -3949,6 +3949,29 @@ ul, ol { padding: 0; list-style: none; }
   <link rel="stylesheet" href="/tools-evidence.css?v=20261120-01">
 <link rel="stylesheet" href="/tools-cinematic.css?v=20261120-layout-06">
 <link rel="stylesheet" href="/tools-weighted.css?v=20261120-weighted-01">
+
+<style id="oce-feature-styles">
+.oce-feature{padding:clamp(52px,7vw,88px) 0;background:#f0eee9;border-top:1px solid #ded9d0;border-bottom:1px solid #ded9d0}
+.oce-feature-wrap{width:min(1240px,calc(100% - 48px));margin:auto}
+.oce-feature-heading{display:flex;align-items:center;gap:18px;margin-bottom:17px;color:#6d263b;font:700 9px/1.4 Arial,sans-serif;letter-spacing:.2em}
+.oce-feature-rule{height:1px;flex:1;background:linear-gradient(90deg,#9a7a62,transparent)}
+.oce-feature-index{color:#77716a;white-space:nowrap;letter-spacing:.13em}
+.oce-feature-visual{position:relative;display:block;overflow:hidden;background:#211b19;border:1px solid #c7b8a8;box-shadow:0 22px 54px rgba(35,27,23,.13);transition:transform .35s ease,box-shadow .35s ease}
+.oce-feature-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.oce-feature-visual:hover{transform:translateY(-3px);box-shadow:0 28px 64px rgba(35,27,23,.2)}
+.oce-feature-visual:hover img{transform:scale(1.012)}
+.oce-feature-visual:focus-visible,.oce-feature-textlink:focus-visible{outline:3px solid #8b3449;outline-offset:4px}
+.oce-feature-cta{position:absolute;right:22px;bottom:20px;padding:12px 16px;background:rgba(26,23,22,.86);border:1px solid rgba(238,222,201,.6);color:#f5ede3;font:700 9px/1 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.oce-feature-cta span{padding-left:14px;font-size:15px}
+.oce-feature-caption{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;padding:21px 2px 0}
+.oce-feature-caption h2{margin:0;color:#202938;font:500 clamp(25px,3vw,38px)/1.08 Georgia,serif;letter-spacing:-.025em}
+.oce-feature-caption h2 span{color:#76263d}
+.oce-feature-caption p{margin:8px 0 0;color:#5e6268;font:400 13px/1.6 Arial,sans-serif;max-width:650px}
+.oce-feature-textlink{flex:none;color:#76263d;font:700 9px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #a9822e;padding:0 0 8px}
+.oce-feature-textlink span{padding-left:8px}
+@media(max-width:650px){.oce-feature-wrap{width:calc(100% - 32px)}.oce-feature-caption{align-items:flex-start;flex-direction:column;gap:16px}.oce-feature-cta{right:10px;bottom:10px;padding:10px 12px;font-size:8px}.oce-feature-heading{gap:10px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){.oce-feature-visual,.oce-feature-visual img{transition:none}}
+</style>
 </head>
 <body>
   <a class="skip" href="index.html#main">Skip to content</a>
@@ -4123,6 +4146,26 @@ ul, ol { padding: 0; list-style: none; }
         </figure>
       </div>
     </section>
+    <!-- ============ ORIGINAL THINKING FEATURE ============ -->
+    <section class="oce-feature" aria-labelledby="oce-feature-title">
+      <div class="oce-feature-wrap">
+        <div class="oce-feature-heading">
+          <span class="oce-feature-kicker">ORIGINAL THINKING · BEHAVIOURAL INSIGHT</span>
+          <span class="oce-feature-rule" aria-hidden="true"></span>
+          <span class="oce-feature-index">02 / CONCEPT</span>
+        </div>
+        <a class="oce-feature-visual" href="/oce/" aria-label="Explore the Opportunity Contamination Effect: full explanation, mechanism and practical examples">
+          <img src="/assets/img/oce-editorial.svg" alt="Editorial illustration of an executive workspace introducing the Opportunity Contamination Effect" loading="lazy" width="1600" height="900">
+          <span class="oce-feature-cta">Explore the concept <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="oce-feature-caption">
+          <div><h2 id="oce-feature-title">The Opportunity Contamination Effect <span>(OCE)</span></h2>
+          <p>How emotional residue from one experience may influence the evaluation of a separate opportunity.</p></div>
+          <a href="/oce/" class="oce-feature-textlink">Read the concept <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
 
     <!-- ============ BUSINESS OVERVIEW CAROUSEL ============ -->
     <section class="business-carousel" id="problems" aria-label="Business capability overview">
