@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+<title id="title">The Opportunity Contamination Effect — core proposition</title>
+<desc id="desc">An ivory editorial poster with a sculptural human profile and its shadow, explaining that the emotional state through which a new opportunity is evaluated may carry traces of a past experience.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f4ec"/><stop offset=".58" stop-color="#eee9df"/><stop offset="1" stop-color="#e6e0d5"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343b45"/><stop offset=".55" stop-color="#182333"/><stop offset="1" stop-color="#0f1a29"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f4d9a8"/><stop offset=".45" stop-color="#fff0cf"/><stop offset="1" stop-color="#b18a53"/></linearGradient>
+ <radialGradient id="light" cx="76%" cy="52%" r="50%"><stop stop-color="#fff4d8" stop-opacity=".95"/><stop offset=".55" stop-color="#e9c990" stop-opacity=".32"/><stop offset="1" stop-color="#e9c990" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-40%" y="-30%" width="190%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect width="1536" height="1024" fill="url(#paper)"/>
+<rect width="38" height="1024" fill="#183653"/>
+<rect x="38" width="5" height="1024" fill="#c4a36b" opacity=".65"/>
+<path d="M0 0H1536V1024H0Z" fill="url(#light)"/>
+<path d="M44 0H1536" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<!-- top masthead -->
+<text x="112" y="58" fill="#17283e" font-family="Arial,sans-serif" font-size="21" letter-spacing="6.5">A BEHAVIOURAL INSIGHT</text>
+<path d="M940 50H1370" stroke="#183653" stroke-width="2" opacity=".7"/>
+<path d="M940 50H1038" stroke="#244d73" stroke-width="5"/>
+<text x="1458" y="63" text-anchor="end" fill="#18283d" font-family="Georgia,serif" font-size="44" letter-spacing="5">OCE</text>
+<!-- headline -->
+<text x="125" y="175" fill="#1a2739" font-family="Georgia,serif" font-size="58" font-style="italic">The</text>
+<text x="125" y="277" fill="#17263a" font-family="Georgia,serif" font-size="91" font-weight="bold" letter-spacing="-3">Opportunity</text>
+<text x="125" y="370" fill="#17263a" font-family="Georgia,serif" font-size="91" font-weight="bold" letter-spacing="-3">Contamination</text>
+<text x="125" y="463" fill="#17263a" font-family="Georgia,serif" font-size="91" font-weight="bold" letter-spacing="-3">Effect <tspan fill="#244d73">(OCE)</tspan></text>
+<path d="M126 505H230" stroke="#244d73" stroke-width="7"/>
+<text x="126" y="578" fill="#273448" font-family="Georgia,serif" font-size="34" font-style="italic">How a past emotional experience can</text>
+<text x="126" y="625" fill="#273448" font-family="Georgia,serif" font-size="34" font-style="italic">influence the way we evaluate a new,</text>
+<text x="126" y="672" fill="#273448" font-family="Georgia,serif" font-size="34" font-style="italic">unrelated opportunity.</text>
+<!-- sculptural head relief -->
+<ellipse cx="1160" cy="620" rx="260" ry="330" fill="#a6a09a" opacity=".22" filter="url(#shadow)"/>
+<path d="M1040 230H1250V708H1040Z" fill="url(#stone)" stroke="#6b6a65" stroke-width="2"/>
+<path d="M1055 245H1235V693H1055Z" fill="none" stroke="#c7b18b" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1236 230L1268 248V723L1236 708Z" fill="#101b2a" opacity=".95"/>
+<path d="M1250 230L1268 248L1268 723L1250 708Z" fill="url(#edge)" opacity=".8"/>
+<!-- profile silhouette cut-out -->
+<path d="M1140 333
+ C1095 337 1070 371 1071 414
+ C1072 441 1085 457 1080 478
+ C1077 493 1062 503 1054 516
+ C1048 526 1057 535 1070 540
+ C1078 544 1077 553 1071 562
+ C1064 573 1072 584 1088 589
+ C1096 594 1098 604 1095 616
+ C1090 641 1099 661 1120 677
+ C1142 694 1185 693 1205 675
+ C1223 658 1223 628 1223 594
+ L1223 415
+ C1223 365 1187 333 1140 333Z" fill="#f1e8d8" opacity=".96"/>
+<path d="M1140 333C1095 337 1070 371 1071 414C1072 441 1085 457 1080 478C1077 493 1062 503 1054 516C1048 526 1057 535 1070 540C1078 544 1077 553 1071 562C1064 573 1072 584 1088 589C1096 594 1098 604 1095 616C1090 641 1099 661 1120 677" fill="none" stroke="#f5dcae" stroke-width="5" opacity=".9"/>
+<path d="M1080 478L1094 482M1070 540L1091 540M1071 562L1090 563M1088 589L1105 590" stroke="#c0a06d" stroke-width="2" opacity=".65"/>
+<!-- projected shadow profile -->
+<path d="M1290 346C1345 353 1380 396 1380 449C1380 481 1363 504 1374 530C1380 546 1402 556 1411 573C1417 585 1407 596 1392 603C1384 608 1387 619 1395 630C1404 644 1394 657 1375 664C1366 668 1363 680 1368 696C1376 724 1364 749 1342 765C1324 779 1300 787 1275 784V350Z" fill="#b7a99a" opacity=".42" filter="url(#soft)"/>
+<path d="M1268 723H1450" stroke="#d0c6b6" stroke-width="3" opacity=".65"/>
+<path d="M930 738H1490" stroke="#d4c9b8" stroke-width="2"/>
+<!-- quote band -->
+<rect x="44" y="790" width="1492" height="234" fill="#f8f5ee" opacity=".92"/>
+<path d="M120 835V968" stroke="#244d73" stroke-width="7"/>
+<text x="164" y="870" fill="#18283d" font-family="Georgia,serif" font-size="34" font-weight="bold">“An opportunity does not necessarily change.</text>
+<text x="164" y="918" fill="#18283d" font-family="Georgia,serif" font-size="34" font-weight="bold">The emotional state through which it is</text>
+<text x="164" y="966" fill="#18283d" font-family="Georgia,serif" font-size="34" font-weight="bold">evaluated may.”</text>
+<path d="M1010 826V980" stroke="#c8c0b4" stroke-width="2"/>
+<text x="1090" y="866" fill="#6e7780" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">DEVELOPED BY</text>
+<text x="1090" y="930" fill="#183653" font-family="Georgia,serif" font-size="47" font-weight="bold">V. Sai Manoj</text>
+<path d="M1090 955H1280" stroke="#c2a06a" stroke-width="3"/>
+</svg>
