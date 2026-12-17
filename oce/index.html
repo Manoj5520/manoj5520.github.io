@@ -22,14 +22,56 @@
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.process{grid-template-columns:repeat(2,1fr)}.step:nth-child(2n){border-right:0}.step:last-child{grid-column:1/-1}.examples{grid-template-columns:1fr}.reset-grid{grid-template-columns:1fr 1fr}.quote{grid-template-columns:5px 1fr}.quote small{grid-column:2}.links a:not(.back){display:none}}
 @media(max-width:520px){.section-head{grid-template-columns:45px 1fr;gap:12px}.num{font-size:27px}.process{grid-template-columns:1fr}.step,.step:nth-child(2n){border-right:0;border-bottom:1px solid var(--line);min-height:0}.step:last-child{grid-column:auto;border-bottom:0}.reset-grid{grid-template-columns:1fr}.boundary{grid-template-columns:1fr;gap:5px}.hero-art{min-height:260px}.quote p{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* OCE visual treatment — explanatory graphics, not decorative filler */
+.oce-visual-board{position:relative;width:100%;max-width:590px;padding:25px 24px 20px;background:linear-gradient(145deg,#202a38,#111a27 78%);border:1px solid #59616a;box-shadow:0 28px 60px rgba(20,27,36,.24);color:#f5f1e9}
+.visual-board-top,.visual-board-foot{display:flex;justify-content:space-between;gap:12px;color:#d7bd8b;font-size:8px;font-weight:700;letter-spacing:.17em}
+.visual-track{display:grid;grid-template-columns:1fr 18px 1fr 18px 1fr;align-items:center;gap:6px;margin:35px 0 26px}
+.visual-node{min-height:118px;padding:13px 10px;border:1px solid rgba(220,210,190,.3);background:rgba(255,255,255,.045);display:flex;flex-direction:column;justify-content:center}
+.visual-node small{font-size:7px;letter-spacing:.12em;color:#d9bd8a}.visual-node b{margin:8px 0 4px;font:500 18px/1.05 var(--serif);color:#fff}.visual-node span{font-size:9px;line-height:1.35;color:#c5cbd2}.visual-node.residue{border-color:#b58b5b;background:rgba(181,139,91,.16)}.visual-node.new{border-color:#7e9ab4}
+.visual-arrow{color:#d5b77f;font-size:17px;text-align:center}
+.visual-filter{display:flex;align-items:center;gap:10px;color:#e7d2aa;font-size:10px;text-align:center}.visual-filter b{max-width:245px;font:500 18px/1.1 var(--serif);color:#fff}.filter-label{font-size:7px;letter-spacing:.15em}.filter-line{height:1px;flex:1;background:linear-gradient(90deg,transparent,#b58b5b)}
+.visual-result{display:flex;align-items:center;justify-content:center;gap:10px;margin:23px 0 18px;padding:13px 8px;border-top:1px solid rgba(255,255,255,.17);border-bottom:1px solid rgba(255,255,255,.17);font-size:9px;text-align:center;color:#d7dce2}.visual-result strong{font-size:18px;color:#d9bd8a}
+.visual-board-foot{justify-content:center;text-align:center;color:#bfc8d1;font-size:7px;line-height:1.5}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:16px}.comparison-side{padding:clamp(22px,3vw,32px);border:1px solid var(--line);background:var(--white)}.evidence-side{border-top:3px solid var(--navy)}.residue-side{border-top:3px solid var(--gold)}.comparison-label{font-size:8px;font-weight:700;letter-spacing:.15em;color:var(--muted)}.comparison-side h3{max-width:440px;margin:12px 0 18px;font:500 clamp(25px,3vw,34px)/1.08 var(--serif)}
+.evidence-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}.evidence-list span{padding:12px;background:#edf1f4;color:#334357;font-size:11px}.comparison-verdict{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:#505966}
+.residue-stack{display:grid;justify-items:center;gap:7px;padding:8px 0}.residue-stack b{font-size:10px;color:var(--burgundy)}.residue-chip{width:min(100%,300px);padding:10px 14px;text-align:center;background:#f0ece4;border:1px solid #d8cbb7;font-size:11px}.result-chip{background:#e8e5df;border-color:#9a8a70;font-weight:700}
+.definition-strip{display:grid;grid-template-columns:170px 1fr;gap:20px;margin-top:18px;padding:22px 24px;background:#1b2635;color:#f7f3eb}.definition-strip b{font:500 23px var(--serif);color:#e1c48f}.definition-strip p{margin:0;color:#e0e4e9;font-size:13px}
+.process{position:relative;gap:10px;border:0;background:transparent}.step{min-height:175px;border:1px solid var(--line);background:var(--white);box-shadow:0 12px 28px rgba(32,40,50,.045)}.step strong{display:inline-grid;place-items:center;width:36px;height:36px;border:1px solid #c5ad83;border-radius:50%;font-size:20px}.step b{margin:14px 0 6px}.step:nth-child(2){border-top:3px solid var(--gold)}.step:nth-child(4){border-top:3px solid var(--burgundy)}
+@media(max-width:800px){.visual-track{grid-template-columns:1fr;gap:5px;margin:22px 0}.visual-node{min-height:76px}.visual-arrow{transform:rotate(90deg)}.visual-filter{flex-wrap:wrap}.comparison{grid-template-columns:1fr}}
+@media(max-width:520px){.oce-visual-board{padding:18px 14px}.visual-board-top,.visual-board-foot{font-size:7px}.visual-result{flex-direction:column;gap:4px}.evidence-list{grid-template-columns:1fr}.definition-strip{grid-template-columns:1fr;gap:6px}}
+
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap topinner"><a class="brand" href="/"><b>VSM</b> / Original Thinking</a><nav class="links"><a href="#mechanism">Mechanism</a><a href="#examples">Examples</a><a href="#limits">Research boundary</a><a class="back" href="/">← Portfolio</a></nav></div></header>
+<header class="topbar"><div class="wrap topinner"><a class="brand" href="/"><b>VSM</b> / Original Thinking</a><nav class="links"><a href="#at-a-glance">Meaning</a><a href="#mechanism">Mechanism</a><a href="#examples">Examples</a><a href="#limits">Research boundary</a><a class="back" href="/">← Portfolio</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">BEHAVIOURAL INSIGHT · CONCEPT 02</p><h1>The Opportunity<br><em>Contamination</em><br>Effect (OCE)</h1><p class="lede">How emotional residue from a negative experience in one context may influence the evaluation of a separate, unrelated opportunity.</p><p class="byline">Proposed behavioural concept · Developed by V. Sai Manoj</p></div>
-<div class="hero-art" role="img" aria-label="A dark conceptual panel with a human profile and a separate shadow profile, representing the emotional lens through which a new opportunity is evaluated"><div class="art-glow"></div><div class="art-shadow"></div><div class="art-frame"><svg viewBox="0 0 260 300" fill="none" aria-hidden="true"><path d="M150 28c-46 0-78 35-78 82 0 23 7 38 18 53l-19 20c-5 5-2 13 5 14l18 2 5 20c2 7 8 10 15 9l17-4c5 0 9 4 9 9v23h34v-39c0-13 8-23 20-29 23-12 35-34 35-63 0-55-33-97-79-97Z" stroke="#e5c58c" stroke-width="3" stroke-linejoin="round"/><path d="M130 274h67" stroke="#e5c58c" stroke-width="1" opacity=".5"/><circle cx="151" cy="112" r="90" stroke="#e5c58c" stroke-opacity=".2" stroke-dasharray="3 8"/></svg></div><div class="art-caption"><span>EMOTIONAL RESIDUE</span><span>NEW OPPORTUNITY</span></div></div></div></section>
+<div class="hero-art" role="img" aria-label="Visual explanation: a previous experience leaves emotional residue which can act as a filter when a person evaluates a separate new opportunity">
+  <div class="art-glow"></div>
+  <div class="oce-visual-board">
+    <div class="visual-board-top"><span>THE OCE MODEL</span><span>PROPOSED MECHANISM</span></div>
+    <div class="visual-track">
+      <div class="visual-node past"><small>CONTEXT A</small><b>Past experience</b><span>Something goes wrong</span></div>
+      <div class="visual-arrow">→</div>
+      <div class="visual-node residue"><small>EMOTIONAL TRACE</small><b>Residue</b><span>Feeling carries forward</span></div>
+      <div class="visual-arrow">→</div>
+      <div class="visual-node new"><small>CONTEXT B</small><b>New opportunity</b><span>Different people / terms</span></div>
+    </div>
+    <div class="visual-filter"><span class="filter-label">THE FILTER</span><div class="filter-line"></div><b>Earlier emotion may colour the new evaluation</b><span class="filter-line"></span></div>
+    <div class="visual-result"><span>Opportunity's actual merits</span><strong>≠</strong><span>How it is emotionally perceived</span></div>
+    <div class="visual-board-foot">THE OPPORTUNITY MAY BE DIFFERENT. THE LENS MAY STILL CARRY THE PAST.</div>
+  </div>
+</div></div></section>
 <div class="wrap quote"><p>“An opportunity does not necessarily change. The emotional state through which it is evaluated may.”</p><small>OCE · Core proposition</small></div>
+<section class="section" id="at-a-glance"><div class="wrap">
+<header class="section-head"><span class="num">01</span><div><p class="kicker">OCE in plain language</p><h2>The new opportunity is not the old experience.</h2><p class="section-lede">OCE describes a possible carry-over effect: a previous experience in one setting leaves an emotional trace that may influence how a separate opportunity is judged. The person may be responding partly to the past, not only to the facts in front of them.</p></div></header>
+<div class="comparison">
+  <article class="comparison-side evidence-side"><span class="comparison-label">EVALUATION WITHOUT THE CARRY-OVER</span><h3>Assess the new opportunity on its own evidence.</h3><div class="evidence-list"><span>Role / offer / proposal</span><span>People and conditions</span><span>Risks and safeguards</span><span>Personal goals and fit</span></div><div class="comparison-verdict">Decision is based on the current opportunity's merits.</div></article>
+  <article class="comparison-side residue-side"><span class="comparison-label">POSSIBLE OCE PATTERN</span><h3>The previous experience becomes an emotional lens.</h3><div class="residue-stack"><span class="residue-chip">Earlier disappointment</span><b>↓ emotional carry-over</b><span class="residue-chip">New opportunity</span><b>↓ coloured interpretation</b><span class="residue-chip result-chip">More guarded evaluation</span></div><div class="comparison-verdict">The new opportunity may be judged partly through an unrelated past event.</div></article>
+</div>
+<div class="definition-strip"><b>In one sentence</b><p>OCE is the proposed effect in which emotional residue from one experience may spill into the evaluation of a different opportunity, even when the new opportunity has its own independent evidence.</p></div>
+</div></section>
 <section class="section" id="mechanism"><div class="wrap"><header class="section-head"><span class="num">01</span><div><p class="kicker">The proposed mechanism</p><h2>How the effect may unfold.</h2><p class="section-lede">OCE describes a possible decision pathway: an earlier negative experience leaves emotional residue that may influence how a separate opportunity is interpreted and assessed.</p></div></header>
 <div class="process">
 <div class="step"><strong>01</strong><b>Past experience</b><p>A negative or disappointing event occurs in one context.</p></div>
